@@ -1,7 +1,7 @@
 {
-  "versionCode": 17,
-  "versionName": "1.16",
+  "versionCode": 18,
+  "versionName": "1.17",
   "apk": "SvenskTV.apk",
-  "sha256": "7cdcd54cbcb11603faac20f3e93af8ff5059044b9a5f6d3ee267dfd292f2fb2b",
-  "notes": "Uppdateringsknapp och notis vid start\nKlocka i Text-TV"
+  "sha256": "d88de763133584aef1a899f757a9ff7f4d88689167cc02c25831daef40336164",
+  "notes": "Säkrare autostart: försöker igen tills appen syns\nVarning om behörighet saknas"
 }
