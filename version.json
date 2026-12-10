@@ -1,7 +1,7 @@
 {
-  "versionCode": 21,
-  "versionName": "1.20",
-  "apk": "SvenskTV.apk",
-  "sha256": "879060d2a911b6fd50afe71b7f0d215f34bba3bf29d306a5d9e7a7f27a0978fc",
-  "notes": "Rättar kraschen vid start i 1.19\nRäddningsläge om appen kraschar vid start"
+  "versionCode": 22,
+  "versionName": "1.21",
+  "apk": "https://raw.githubusercontent.com/PyroRoX/kestrel-feed/e4fe4cde6a5aa123caa007620a052ccd8d88d6d2/SvenskTV.apk",
+  "sha256": "77b803acee9f2fad36f19985c7bf21555d12004c81b8c432b30bd0a48ac09323",
+  "notes": "Analog klocka i gammal TV-stil med sekundvisare (röda knappen)"
 }
