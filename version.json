@@ -1,7 +1,7 @@
 {
-  "versionCode": 18,
-  "versionName": "1.17",
+  "versionCode": 19,
+  "versionName": "1.18",
   "apk": "SvenskTV.apk",
-  "sha256": "d88de763133584aef1a899f757a9ff7f4d88689167cc02c25831daef40336164",
-  "notes": "Säkrare autostart: försöker igen tills appen syns\nVarning om behörighet saknas"
+  "sha256": "b8b19d6e72dcd0493e045ab8e18b79e86146cc45e559e5cb6a200ff8bed9b95b",
+  "notes": "Flip-klocka i Text-TV-stil\nSidnumret som brickor till vänster"
 }
