@@ -1,7 +1,7 @@
 {
-  "versionCode": 22,
-  "versionName": "1.21",
-  "apk": "https://raw.githubusercontent.com/PyroRoX/kestrel-feed/e4fe4cde6a5aa123caa007620a052ccd8d88d6d2/SvenskTV.apk",
-  "sha256": "77b803acee9f2fad36f19985c7bf21555d12004c81b8c432b30bd0a48ac09323",
-  "notes": "Analog klocka i gammal TV-stil med sekundvisare (röda knappen)"
+  "versionCode": 23,
+  "versionName": "1.22",
+  "apk": "https://raw.githubusercontent.com/PyroRoX/kestrel-feed/a854179cda2c34cf149943011cd8a578039aba64/SvenskTV.apk",
+  "sha256": "8cde54bcf6eba5c865130b5e8a09d0dbe398818ddf5d7df93da8c6b4c0328a7b",
+  "notes": "Stabilare start: första kanalen får mer tid och ett extra försök\nSnabbare uppstart av bilden\nHanterar hack i direktsändningen bättre"
 }
