@@ -1,7 +1,7 @@
 {
-  "versionCode": 20,
-  "versionName": "1.19",
+  "versionCode": 21,
+  "versionName": "1.20",
   "apk": "SvenskTV.apk",
-  "sha256": "936a5a6d88d36bb2e900b672b5db19d5b82b4dc2bb42f8af15448287924d5067",
-  "notes": "Röd LED-klocka uppe till vänster – visa/dölj med röda knappen"
+  "sha256": "879060d2a911b6fd50afe71b7f0d215f34bba3bf29d306a5d9e7a7f27a0978fc",
+  "notes": "Rättar kraschen vid start i 1.19\nRäddningsläge om appen kraschar vid start"
 }
