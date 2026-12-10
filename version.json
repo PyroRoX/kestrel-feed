@@ -1,7 +1,7 @@
 {
-  "versionCode": 19,
-  "versionName": "1.18",
+  "versionCode": 20,
+  "versionName": "1.19",
   "apk": "SvenskTV.apk",
-  "sha256": "b8b19d6e72dcd0493e045ab8e18b79e86146cc45e559e5cb6a200ff8bed9b95b",
-  "notes": "Flip-klocka i Text-TV-stil\nSidnumret som brickor till vänster"
+  "sha256": "936a5a6d88d36bb2e900b672b5db19d5b82b4dc2bb42f8af15448287924d5067",
+  "notes": "Röd LED-klocka uppe till vänster – visa/dölj med röda knappen"
 }
