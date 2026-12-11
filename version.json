@@ -1,7 +1,7 @@
 {
-  "versionCode": 28,
-  "versionName": "1.27",
-  "apk": "https://raw.githubusercontent.com/PyroRoX/kestrel-feed/02e8447448443d17b1ee6684b304a93070625590/SvenskTV.apk",
-  "sha256": "103eef8723c9864a93fc85e9b1305684e27c45bf7bb0eeffa25e15808bb9f793",
-  "notes": "Lägg in GitHub-nyckeln via mobilen med QR-kod"
+  "versionCode": 29,
+  "versionName": "1.28",
+  "apk": "https://raw.githubusercontent.com/PyroRoX/kestrel-feed/82596a14ef7dd3625eeebb02395cbda53d1e2c0f/SvenskTV.apk",
+  "sha256": "c3028639dac281161cb010e6dacfbbce7749c265bbfdd8d3183374c558c6a99e",
+  "notes": "Varje TV får ett eget namn och en egen loggmapp"
 }
