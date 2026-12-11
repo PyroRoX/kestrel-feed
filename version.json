@@ -1,7 +1,7 @@
 {
-  "versionCode": 24,
-  "versionName": "1.23",
-  "apk": "https://raw.githubusercontent.com/PyroRoX/kestrel-feed/6e64c1117d400e44c07c1500416b5eeadd010163/SvenskTV.apk",
-  "sha256": "a190a7090ba9c50cdf6953143dbfc912622b1c0d2c135f00110fc37bccf11bd7",
-  "notes": "Upptäcker om appen fryser och startar om sig själv\nUpptäcker om bilden står still\nTydligare logg"
+  "versionCode": 25,
+  "versionName": "1.24",
+  "apk": "https://raw.githubusercontent.com/PyroRoX/kestrel-feed/3b71a3900580b604c77231d7e5ba05082c52ad0d/SvenskTV.apk",
+  "sha256": "7b7a7f8fa2049e336a663c67ed534a478a5a1e9bef582c1bd9085b60df000bc2",
+  "notes": "Felkoder och mer detaljer i felsökningsloggen"
 }
