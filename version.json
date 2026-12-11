@@ -1,7 +1,7 @@
 {
-  "versionCode": 26,
-  "versionName": "1.25",
-  "apk": "https://raw.githubusercontent.com/PyroRoX/kestrel-feed/9b3a4d3f970f3b70a5807530c828d6e36b8ac0e9/SvenskTV.apk",
-  "sha256": "58cf49082b010c6111b6c2dd0f5c9ea04c8f9f4d37d8aff5b1b9b3d2ed0913d6",
-  "notes": "Logguppladdning till GitHub (Inställningar)"
+  "versionCode": 27,
+  "versionName": "1.26",
+  "apk": "https://raw.githubusercontent.com/PyroRoX/kestrel-feed/864a2dcb52f7d03dfa10c7e9c39839766738a691/SvenskTV.apk",
+  "sha256": "8748bcd6724a419e8ec147ad74ebe5636f41b41ef0be0c60dfe0d060696f2a56",
+  "notes": "Felkoderna har en egen sida under Inställningar"
 }
