@@ -1,7 +1,7 @@
 {
-  "versionCode": 29,
-  "versionName": "1.28",
-  "apk": "https://raw.githubusercontent.com/PyroRoX/kestrel-feed/82596a14ef7dd3625eeebb02395cbda53d1e2c0f/SvenskTV.apk",
-  "sha256": "c3028639dac281161cb010e6dacfbbce7749c265bbfdd8d3183374c558c6a99e",
-  "notes": "Varje TV får ett eget namn och en egen loggmapp"
+  "versionCode": 30,
+  "versionName": "1.29",
+  "apk": "https://raw.githubusercontent.com/PyroRoX/kestrel-feed/38e7fac6241ea90c73a704631bb1ce07850245b3/SvenskTV.apk",
+  "sha256": "456a74bc93d43ff30ab51b0f9d88345e00b9183df5f62dcd4f8a94cf0d99c6f3",
+  "notes": "Genomgång: stabilare logguppladdning, rätt besked när internet är nere, kanalordningen behålls när en kanal byter adress, mindre app (1,4 MB)"
 }
