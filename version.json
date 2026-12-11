@@ -1,7 +1,7 @@
 {
-  "versionCode": 23,
-  "versionName": "1.22",
-  "apk": "https://raw.githubusercontent.com/PyroRoX/kestrel-feed/a854179cda2c34cf149943011cd8a578039aba64/SvenskTV.apk",
-  "sha256": "8cde54bcf6eba5c865130b5e8a09d0dbe398818ddf5d7df93da8c6b4c0328a7b",
-  "notes": "Stabilare start: första kanalen får mer tid och ett extra försök\nSnabbare uppstart av bilden\nHanterar hack i direktsändningen bättre"
+  "versionCode": 24,
+  "versionName": "1.23",
+  "apk": "https://raw.githubusercontent.com/PyroRoX/kestrel-feed/6e64c1117d400e44c07c1500416b5eeadd010163/SvenskTV.apk",
+  "sha256": "a190a7090ba9c50cdf6953143dbfc912622b1c0d2c135f00110fc37bccf11bd7",
+  "notes": "Upptäcker om appen fryser och startar om sig själv\nUpptäcker om bilden står still\nTydligare logg"
 }
